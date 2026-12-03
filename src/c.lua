@@ -381,7 +381,7 @@ calc.functions = {
 
 	["xp"] = function() calc.Push( UnitXP( "player" ) ) end,
 	["xpmax"] = function() calc.Push( UnitXPMax( "player" ) ) end,
-	["token"] = function() calc.Push( C_WowTokenPublic.GetCurrentMarketPrice() / 10000 or 0 ) end,
+	["token"] = function() C_WowTokenPublic.UpdateMarketPrice(); calc.Push( C_WowTokenPublic.GetCurrentMarketPrice() / 10000 or 0 ) end,
 
 	-- Farey
 	["///"] = calc.Farey,
